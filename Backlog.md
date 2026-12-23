@@ -1,4 +1,5 @@
 # New
+* Fix layout of game over screen
 * Release to web (github pages)
 * Release to android
 * Release to desktop
